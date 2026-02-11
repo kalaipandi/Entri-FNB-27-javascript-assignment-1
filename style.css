@@ -1,0 +1,51 @@
+body {
+  background: #eef2f3;
+  font-family: Arial, sans-serif;
+}
+.grade-box {
+  width: 400px;
+  background: #fff;
+  margin: 180px auto;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+  text-align: center;
+  transition: 0.3s;
+ 
+}
+.grade-box:hover {
+  background-color: #f0f0f0;
+  box-shadow: 0 0 10px gray;
+    transform: scale(1.1);
+    /* //zoomig will use  */
+}
+.grade-box h2 {
+  margin-bottom: 20px;
+}
+
+.grade-box input {
+  width: 70%;
+  padding: 10px;
+  margin-bottom: 10px;
+  font-size: 15px;
+  margin: 10px;
+}
+
+.grade-box button {
+  margin-top: 10px;
+  padding: 10px 25px;
+  background: #28a745;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.grade-box button:hover {
+  background: #218838;
+}
+
+.output p {
+  font-size: 16px;
+  margin: 8px 0;
+}
